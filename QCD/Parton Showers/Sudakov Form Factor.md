@@ -1,0 +1,9 @@
+The Sudakov form form factor is the driving term of a probabilistic simulation of multiple parton radiation. For partons of type $a\in \{ q,g \}$, the splitting function is $\Gamma_{a}(T,t)$ the Sudakov form factor is
+$$\Delta_{a}(T,t)=\exp\left[ -\int_{t}^{T} \frac{dt'}{t'} \frac{\alpha_{s}}{\pi}\Gamma_{a}(T,t') \right]\tag{1.1}.$$
+The integral is from a large scale $T$ to a smaller scale $t$.
+
+Given the integrand is of the form $\Gamma(T,t')/t'\simeq \log(T/t')/t'$ indicates that the scales for splitting should be bounded from below to prevent divergence. The typical IR cut-off $t_{c}$ is of the order of a few $\Lambda_{\text{QCD}}$, $t'\geq t_{c}>0$. Given a large starting scale $T$, and assuming scale independent strong coupling, the probability for a quark or a gluon to emit a gluon above $t_{c}$ is
+$$1-\Delta_{q,g}(T,t_{c})=1-\exp\left[ -\frac{C_{F,A}\alpha_{s}}{\pi}\left( \log^2 \frac{T}{t_{c}}-\tilde{\gamma}_{q,g}^{(1)}\log \frac{T}{t_{c}} \right) \right] = \frac{C_{F,A}\alpha_{s}}{\pi}\left( \log^2 \frac{T}{t_{c}}-\tilde{\gamma}^{(1)}_{q,g}\log \frac{T}{t_{c}} \right)+\mathcal{O}(\alpha_{s}^2)\tag{1.2}.$$
+Due to its probabilistic nature, the Sudakov form factor incorporates real, resolvable emissions (taken into account in the driving term) as well as unresolvable (taken into account by introducing the cut off). These unresolvable emissions are either soft or collinear real gluon emission at scales below the cut off. ![[Pasted image 20261202155137.png|425]]
+
+Both exhibit IR divergence which cancel out and since the Sudakov has no pole terms, it must resum all large logarithms at LO. 
