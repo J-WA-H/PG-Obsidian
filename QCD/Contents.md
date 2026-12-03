@@ -27,3 +27,7 @@ QCD to NLO:
 - [[Catani-Seymour Dipole Subtraction]]
 
 Parton Showers:
+- [[Sudakov Form Factor]]
+- [[Initial State Parton Showers]]
+- [[Parton Shower Algorithms]]
+- 
