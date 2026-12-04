@@ -30,4 +30,6 @@ Parton Showers:
 - [[Sudakov Form Factor]]
 - [[Initial State Parton Showers]]
 - [[Parton Shower Algorithms]]
+- [[Angular Ordering]]
+- [[Dipole Showers]]
 - 
