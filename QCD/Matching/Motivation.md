@@ -1,0 +1,9 @@
+Matching methods aim to combine parton showers and fixed order matrix elements to get the best features of both - exact order-by-order calculations which capture all quantum interferences, with possibly higher order effects due to virtual corrections, and the parton shower which simulates soft and collinear emissions to LO or NLO. The fixed-order accuracy of the hard emissions of the overall cross-section must be maintained, and the fixed-order accuracy of the hardest emissions should also be guaranteed, but supplemented with leading logarithms that are captured by the parton showers [[Sudakov Form Factor]]. All further, softer or more collinear emissions must still be described at the intrinsic accuracy of the parton shower. 
+
+The issue with combining them is that both may allow for the emission of additional partons off a core process, which would lead to unwanted double counting if not properly taken into account.
+
+To visualise the underlying problem, consider the diagram below where orders of $\alpha_{s}$ and the accompanying logarithms $L$ are depicted for the resolvable parton emissions in $e^{-}e^{+}\to q\bar{q}+X$.
+![[Pasted image 20261207150949.png|385]]
+
+The resolvable partons could, for example, be jets defined by a suitable algorithm. For every jet emission, the order of $\alpha_{s}$ is increased by one and up to two new logarithms can emerge. This is the pattern at LO, and higher order corrections only tend to add an order in the coupling without adding a new logarithm. In this diagram the fixed order matrix elements, being of fixed order $\alpha_{s}$, live on one vertical line. For parton showers however, resumming terms of the form $\alpha_{s}L^{2n}$ and possibly also $\alpha_{s}L^{2n-1}$, occupies the diagonals. These lines cross, which indicates double counting, which can either be positive (overcounting) or negatice (contributions are missed by both).
+

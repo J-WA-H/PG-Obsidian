@@ -1,12 +1,19 @@
 Parton showers have emerged that are based on dipoles forming the [[Catani-Seymour Dipole Subtraction]] kernels. The idea is to retain the notion of a well-defined splitting parton but also explicitly identify the spectator parton in the splitting whose kinematics in turn impacts on the splitting kernels.
 
 1. Splitting kernels: The dipole shower is specified by employing the Catani-Seymour dipole splitting kernels. For massless partons, the $\mathbf{FF}$ kernels are
-$$\mathcal{K}^{(\mathbf{FF})}_{qg,k}=C_{F}\left[ \frac{2}{1-z_{i}(1-y_{ij;k})}-(1+z_{i}) \right] \\ \mathcal{K}^{(\mathbf{FF})}_{gg,k}=2C_{A}\left[ \frac{1}{1-z_{i}(1-y_{ij;k})}+\frac{1}{1-(1-z_{i})(1+y_{ij;k})}-2+z_{i}(1-z_{i}) \right]\\ \mathcal{K}_{q\bar{q},k}^{(\mathbf{FF})}=T_{R}[1-2z_{i}(1-z_{i})]\tag{5.1}.$$
-These depend on a recoil parameter $y_{ij;k}$ and a splitting parameter $z_{i}$,
-$$y_{ij;k}=\frac{p_{i}p_{j}}{p_{i}p_{j}+p_{i}p_{k}+p_{j}p_{k}},\\ z_{i} = \frac{p_{i}p_{k}}{p_{i}p_{k}+p_{j}p_{k}}=1-z_{j}.\tag{5.2}$$
-The $\mathbf{FI},\mathbf{IF},\mathbf{II}$ expressions emerge from the $\mathbf{FF}$ case by replacing $p_{i,k}\leftrightarrow-p_{a,b}$.
+   $$\mathcal{K}^{(\mathbf{FF})}_{qg,k}=C_{F}\left[ \frac{2}{1-z_{i}(1-y_{ij;k})}-(1+z_{i}) \right] \\ \mathcal{K}^{(\mathbf{FF})}_{gg,k}=2C_{A}\left[ \frac{1}{1-z_{i}(1-y_{ij;k})}+\frac{1}{1-(1-z_{i})(1+y_{ij;k})}-2+z_{i}(1-z_{i}) \right]\\ \mathcal{K}_{q\bar{q},k}^{(\mathbf{FF})}=T_{R}[1-2z_{i}(1-z_{i})]\tag{5.1}.$$
+   These depend on a recoil parameter $y_{ij;k}$ and a splitting parameter $z_{i}$,
+   $$y_{ij;k}=\frac{p_{i}p_{j}}{p_{i}p_{j}+p_{i}p_{k}+p_{j}p_{k}},\\ z_{i} = \frac{p_{i}p_{k}}{p_{i}p_{k}+p_{j}p_{k}}=1-z_{j}.\tag{5.2}$$
+   The $\mathbf{FI},\mathbf{IF},\mathbf{II}$ expressions emerge from the $\mathbf{FF}$ case by replacing $p_{i,k}\leftrightarrow-p_{a,b}$.
+   Note that the splitting kernels come with a factor of $\frac{1}{p_{i}p_{j}}$ which is a suitably strong coupling factor. The normalisation that takes into account the number of spectators is $1/N_{spec}$.
 
-Note that the splitting kernels come with a factor of $\frac{1}{p_{i}p_{j}}$ which is a suitably strong coupling factor, The normalisation that takes into account the number of spectators is $1/N_{spec}$.
-
-2. Evolution and splitting parameters
-
+2. Evolution and splitting parameters: In principle this formalism allows different evolution parameters to be employed including the invariant mass $s_{ij}$ of the pair after splitting or its transverse momentum. The transverse momentum was defined by 
+   $$t=k_{\perp}^{2}=\begin{cases} 2p_{i}p_{j}z_{i}(1-z_{i}) & \text{for final state emissions} \\ 2p_{a}p_{j}(1-x_{a}) & \text{for initial-state emissions} \end{cases}\tag{5.3}$$
+   for massless partons. Massive partons are more complicated.
+   The transverse momentum  $k_{\perp}^2$ is used as a renormalisation sale for strong coupling and a factorisation scale at which the PDFs are evaluated in the initial state splitting processes. There is a modification to the evolution parameter $t=k_{\perp}^2$ that can make it flavour specific which better describes the singular nature of the splitting kernel. E.g. for the massless final-state splittings $(\tilde{ij})+\tilde{k}\to i+j+k$ the refined evolution paramter is
+   $$t=2p_{i}p_{j}\cdot \begin{cases} z_{i}(1-z_{i}) & \text{if } i,j=g \\ (1-z_{i}) & \text{if } i\neq g \text{ and } j=g \\ z_{i} & \text{if } i=g \text{ and } j\neq g \\ z_{i}(1-z_{i})  & \text{if } i,j\neq g \end{cases}\tag{5.4}$$
+   while for initial state splittings it is given by
+   $$t=2p_{a}p_{j}\cdot \begin{cases} 1-x_{aj,k} & \text{if } j=g \\ 1 & \text{if } j\neq g \end{cases}.\tag{5.5}$$
+3. Construction of kinematics: Originally a recoil scheme was used, essentially the inverse of Catani-Seymour mappings. E.g. for massless $\mathbf{FF}$ splittings the kinematics are constructed as
+   $$p_{i} = z_{i}\tilde{p}_{ij}+(1-z_{i})y_{ij;k}\tilde{p}_{k}+\vec{k}_{\perp}, \\ p_{j}=(1-z_{i})\tilde{p}_{ij}+z_{i}y_{ij;k}\tilde{p}_{k}-\vec{k}_{\perp} \\ p_{k}=(1-y_{ij;k})\tilde{p}_{k}.\tag{5.6}$$
+   There is a caveat in how the kinematics are constructed. In the $\mathbf{FF}$ case, the Catani-Seymour had been inverted, but for initial state showering this is not the case as it would lead to the violation of NLL accuracy. Consider the case where an incident quark-anti-quark pair producing a gauge boson emits a gluon. For the first gluon emission there is no other final state particle, and the gauge boson must compensate for the transverse momentum by recoiling against this gluon and experiencing a $k_{\perp}$ kick. The first gluon would decouple the quark-anti-quark pair in colour space so for the emission off one of the incoming quarks, the gluon must first act as a spectator in this $\mathbf{IF}$ splitting and take all the recoil to compensate for the transverse momentum. 

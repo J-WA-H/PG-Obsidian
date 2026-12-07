@@ -42,4 +42,3 @@ $$\mathcal{V}=2\mathrm{Re}[\mathcal{M}_{u\bar{d}\to W^{+}}^{(1)}\mathcal{M}^{*(0
 In conventional dimensional regularisation, with $a^{CDR}=1$, this thus leads to the result for the full virtual contribution. To complete the derivation it is only necessary to demonstrate that the contribution of the self-energy corrections is zero. Repeating the same steps as above for the self-energy contributions, the result is proportional to the value of the integral
 $$\int \frac{d^D\ell}{(2\pi)^{D}} \frac{1}{(\ell^2)^2}\tag{2.17}.$$
 However since this integral has dimension $D-4$ but contains no dimensionful quantities with which to express the result, it must vanish. As a result, self-energy contributions on massless external lines are zero within dimensional regularisation.
-

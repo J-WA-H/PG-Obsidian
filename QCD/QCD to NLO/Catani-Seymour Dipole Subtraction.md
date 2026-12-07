@@ -15,3 +15,6 @@ Here, to simplify the notation, the sum over the dipole terms $\tilde{\mathcal{D
 This structure is reflected by a sum of the corresponding integrated terms, to be added back to the virtual contribution,
 $$\mathcal{I}^{(\mathcal{S})}(\Phi_{\mathcal{B}},\varepsilon)=\sum_{\text{dipoles}}\mathcal{I}^{(\mathcal{D})}(p_{a},p_{b};p_{1},p_{2},\dots p_{i=1},p_{i+1},\dots ,p_{n+1})=\sum_{ij,k}\mathcal{B}_{ij,k}(\Phi_{\mathcal{B}})\otimes \mathcal{I}_{ij;k}^{(\mathcal{D})}(\Phi_{\mathcal{B}}) \to \mathcal{B}(\Phi_{\mathcal{B}})\otimes  \mathbf{D}(\Phi_{\mathcal{B}}).\tag{5.4}$$
 Here one final state has been integrated out. This stresses that there are only $n$ particles in the final state of this integrated terms, which therefore have Born-level kinematics.
+
+The master equation for $Q_{\perp}$, the transverse momentum, is given by
+$$\frac{d\sigma_{AB\to X}}{dydQ^2_{\perp}}=\sum_{ij}\pi\hat{\sigma}_{ij\to X}^{(\text{LO})}\left\{  \int \frac{d^2b_{\perp}}{(2\pi)^{2}}[\exp(i\vec{b}_{\perp}\cdot \vec{Q}_{\perp})\tilde{W}_{ij}(b;Q,x_{A},x_{B})]+Y_{ij\to X}(Q_{\perp};Q,x_{A},x_{B})  \right\}\tag{5.5}.$$
