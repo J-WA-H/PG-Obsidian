@@ -33,7 +33,10 @@ Parton Showers:
 - [[Angular Ordering]]
 - [[Dipole Showers]]
 
-Matching:
+Matching and Merging:
 - [[Motivation]]
 - [[Matrix Element Corrections]]
+- [[POWHEG Method]]
+- [[MC@NLO]]
+- [[Multijet Merging]]
 - 

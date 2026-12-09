@@ -25,3 +25,5 @@ where the splitting parameter $z$ is given by
 $$z=\frac{1}{2} + \frac{{x_{1}+2x_{3}-1}}{2x_{1}}\tag{2.8}$$
 for massless quarks. The acceptance weight is given by the ratio of $x_{1}^2+x_{3}^2$ and the terms in the curly brackets. The algorithm is then to generate an emission through the parton shower, and to accept it with a probability given by the ratios of the two expressions above. For angular ordering, the ratio plotted is 
 ![[Pasted image 20261207165011.png|300]]
+
+This method does have some limitations. First of all it depends on the parton shower expression to be larger than the exact matrix element in all emission phase space, which is not always the case. This cannot be used at hadron colliders for example where the emission phase space isn't fully covered by the parton shower.
